@@ -1,0 +1,55 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "wp-blocks/buttons",
+  "version": "1.0.0",
+  "title": "Buttons (Custom)",
+  "category": "layout",
+  "icon": "button",
+  "description": "Primary and secondary button pair with custom styling matching the site's brand. Supports up to two buttons per block.",
+  "keywords": ["button", "cta", "link", "action"],
+  "supports": {
+    "html": false,
+    "anchor": true,
+    "align": ["center", "full"]
+  },
+  "attributes": {
+    "primaryLabel": {
+      "type": "string",
+      "default": ""
+    },
+    "primaryUrl": {
+      "type": "string",
+      "default": ""
+    },
+    "primaryOpenInNewTab": {
+      "type": "boolean",
+      "default": false
+    },
+    "showSecondary": {
+      "type": "boolean",
+      "default": false
+    },
+    "secondaryLabel": {
+      "type": "string",
+      "default": ""
+    },
+    "secondaryUrl": {
+      "type": "string",
+      "default": ""
+    },
+    "secondaryOpenInNewTab": {
+      "type": "boolean",
+      "default": false
+    },
+    "alignment": {
+      "type": "string",
+      "default": "left",
+      "enum": ["left", "center", "right"]
+    }
+  },
+  "textdomain": "wp-blocks-plugin",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css"
+}

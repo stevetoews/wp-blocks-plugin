@@ -1,0 +1,96 @@
+/* Card block — frontend + editor styles */
+
+.wp-block-wp-blocks-card {
+	display: flex;
+	flex-direction: column;
+	border-radius: 0.5rem;
+	overflow: hidden;
+	background: #ffffff;
+	border: 1px solid #e5e7eb;
+	box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.08);
+	transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.wp-block-wp-blocks-card:hover {
+	box-shadow: 0 4px 12px 0 rgb(0 0 0 / 0.12);
+	transform: translateY( -2px );
+}
+
+.card-image-wrap {
+	overflow: hidden;
+	aspect-ratio: 16 / 9;
+}
+
+.card-image {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	display: block;
+}
+
+.card-body {
+	padding: 1.5rem;
+	display: flex;
+	flex-direction: column;
+	flex: 1;
+}
+
+.card-title {
+	font-size: 1.25rem;
+	font-weight: 700;
+	line-height: 1.3;
+	margin: 0 0 0.75rem;
+	color: #111827;
+}
+
+.card-text {
+	font-size: 0.9375rem;
+	line-height: 1.65;
+	color: #4b5563;
+	margin: 0 0 1.25rem;
+	flex: 1;
+}
+
+.card-link {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.25rem;
+	font-size: 0.875rem;
+	font-weight: 600;
+	color: #111827;
+	text-decoration: none;
+	border-bottom: 2px solid currentColor;
+	padding-bottom: 1px;
+	transition: opacity 0.2s ease;
+	align-self: flex-start;
+}
+
+.card-link:hover {
+	opacity: 0.7;
+}
+
+/* Editor: image picker placeholder */
+.card-image-placeholder {
+	display: flex !important;
+	align-items: center;
+	justify-content: center;
+	width: 100%;
+	aspect-ratio: 16 / 9;
+	background: #f3f4f6 !important;
+	border: 2px dashed #d1d5db !important;
+	color: #6b7280 !important;
+	font-size: 0.875rem !important;
+	border-radius: 0 !important;
+}
+
+.card-image-editor {
+	position: relative;
+}
+
+.card-image-actions {
+	position: absolute;
+	top: 8px;
+	right: 8px;
+	display: flex;
+	gap: 4px;
+}

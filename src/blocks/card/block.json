@@ -1,0 +1,53 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "wp-blocks/card",
+  "version": "1.0.0",
+  "title": "Card",
+  "category": "layout",
+  "icon": "index-card",
+  "description": "Reusable card with image, title, body text, and optional link. Use inside Columns or a grid.",
+  "keywords": ["card", "tile", "feature", "post"],
+  "supports": {
+    "html": false,
+    "anchor": true
+  },
+  "attributes": {
+    "imageId": {
+      "type": "number",
+      "default": 0
+    },
+    "imageUrl": {
+      "type": "string",
+      "default": ""
+    },
+    "imageAlt": {
+      "type": "string",
+      "default": ""
+    },
+    "title": {
+      "type": "string",
+      "default": ""
+    },
+    "body": {
+      "type": "string",
+      "default": ""
+    },
+    "linkLabel": {
+      "type": "string",
+      "default": ""
+    },
+    "linkUrl": {
+      "type": "string",
+      "default": ""
+    },
+    "linkOpenInNewTab": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "textdomain": "wp-blocks-plugin",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css"
+}
