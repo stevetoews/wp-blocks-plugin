@@ -30,7 +30,7 @@ function wp_blocks_plugin_register_blocks(): void {
 	];
 
 	foreach ( $blocks as $block ) {
-		register_block_type( WP_BLOCKS_PLUGIN_DIR . 'build/blocks/' . $block );
+		register_block_type( WP_BLOCKS_PLUGIN_DIR . 'build/' . $block );
 	}
 }
 add_action( 'init', 'wp_blocks_plugin_register_blocks' );

@@ -4,8 +4,8 @@
   "description": "Custom Gutenberg blocks — Hero, Card, Buttons. Foundation for all client projects.",
   "private": true,
   "scripts": {
-    "build": "wp-scripts build src/blocks/hero/index.js src/blocks/card/index.js src/blocks/buttons/index.js --output-path=build/blocks",
-    "start": "wp-scripts start src/blocks/hero/index.js src/blocks/card/index.js src/blocks/buttons/index.js --output-path=build/blocks",
+    "build": "wp-scripts build",
+    "start": "wp-scripts start",
     "format": "wp-scripts format",
     "lint:js": "wp-scripts lint-js",
     "lint": "npm run lint:js"
